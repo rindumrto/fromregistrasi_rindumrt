@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REGISTRATION FORMt</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2 class="title">
+      Registration for <br />coding competition enrollment 2025
+    </h2>
+    <div class="form">
+      <form action="result.html" target="_blank" method="get" autocomplete="on">
+        <div class="kategori">
+          <label for="kategori">kategori</label>
+          <select name="kategori" id="kategori" required>
+            <option value="kids">kids 8-10</option>
+            <option value="teens">teens 11-13</option>
+            <option value="highschool">highschool 14-16</option>
+            <option value="adult">adult 17-21</option>
+          </select>
+        </div>
+        <br />
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" required />
+        <br />
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required />
+        <br />
+        <label for="address">Address</label>
+        <textarea name="address" id="address" required></textarea>
+        <br />
+        <label for="number phone">Number Phone</label>
+        <input type="number" name="number phone" id="number phone" required />
+        <br />
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" required />
+        <br />
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age" min="8" max="21" required />
+        <br />
+        <label for="date">Date</label>
+        <input type="date" name="date" id="date" required />
+        <br />
+
+        <!-- Gender -->
+        <div class="gender">
+          <h4>Gender</h4>
+          <label for="male">Male</label>
+          <input type="radio" name="gender" id="male" value="male" />
+          <label for="female">Female</label>
+          <input type="radio" name="gender" id="female" value="female" />
+          <br />
+        </div>
+        <br />
+
+        <!-- Documents -->
+        <div class="documents">
+          <h4>Documents</h4>
+          <label for="student-card">Student Card</label>
+          <input
+            type="checkbox"
+            name="documents"
+            id="student-card"
+            value="student-card"
+          />
+          <label for="biodata">Biodata</label>
+          <input
+            type="checkbox"
+            name="documents"
+            id="biodata"
+            value="biodata"
+          />
+          <label for="contract">Contract Form</label>
+          <input
+            type="checkbox"
+            name="documents"
+            id="contract form"
+            value="contract from"
+          />
+        </div>
+        <br />
+        <label for="file">Upload File</label>
+        <br />
+        <input type="file" name="file" id="file" />
+        <br />
+        <label for="submit"></label>
+        <input type="submit" name="submit" id="submit" class="submit-btn" />
+      </form>
+      <h1 class="sub-title">THANNKS FOR SUBMITTING</h1>
+    </div>
+  </body>
+</html>
